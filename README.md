@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 
 ### ISTD
 
@@ -336,6 +336,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-11-27**|**TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks**|Jacob Lin et.al.|[link](http://arxiv.org/abs/2611.37954v1)|null|
+|**2026-11-27**|**Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers**|Thomas Barthel et.al.|[link](http://arxiv.org/abs/2611.37950v1)|null|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[link](http://arxiv.org/abs/2611.37948v1)|null|
+|**2026-11-27**|**A Quantum Duality for Grokking Transformers**|Yu-An Chen et.al.|[link](http://arxiv.org/abs/2611.37934v1)|null|
+|**2026-11-27**|**Formalizing a Syntax-Directed Graph Rewriting Language in Rocq**|Naoki Yamamoto et.al.|[link](http://arxiv.org/abs/2611.37927v1)|null|
+|**2026-11-27**|**AnyStitch: Generative Large Parallax Image Stitching**|Zixuan Chen et.al.|[link](http://arxiv.org/abs/2611.37898v1)|null|
+|**2026-11-27**|**Exploring the Potential of Multi-objective Optimization for Single-task Model Learning**|Rasa Khosrowshahli et.al.|[link](http://arxiv.org/abs/2611.37884v1)|null|
+|**2026-11-27**|**Transitions in optimal matchings with concave costs on the line**|Grigorii Buklei et.al.|[link](http://arxiv.org/abs/2611.37875v1)|null|
+|**2026-11-27**|**W-symmetries, anomalies and heterotic backgrounds with $G_2$ holonomy**|Loukas Grimanellis et.al.|[link](http://arxiv.org/abs/2611.37865v1)|null|
+|**2026-11-27**|**Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion**|Rui Chen et.al.|[link](http://arxiv.org/abs/2611.37846v1)|null|
+|**2026-11-27**|**Rectifying Latent Dynamics inside Looped Transformers**|Jizhihui Liu et.al.|[link](http://arxiv.org/abs/2611.37814v1)|null|
+|**2026-11-27**|**Gross--Pitaevskii--Poisson condensates from anti-de Sitter holography**|Bao-Duy Le et.al.|[link](http://arxiv.org/abs/2611.37809v1)|null|
+|**2026-11-27**|**An edge-to-cloud pipeline for near-real-time biological interpretation of echosounder data**|Wu-Jung Lee et.al.|[link](http://arxiv.org/abs/2611.37806v1)|null|
+|**2026-11-27**|**Beyond a single frame: multi-frame reflection removal**|Yu Chen et.al.|[link](http://arxiv.org/abs/2611.37792v1)|null|
+|**2026-11-27**|**Chern Insulators as Fixed Points of Entanglement Renormalization**|Hing Nin Chan et.al.|[link](http://arxiv.org/abs/2611.37788v1)|null|
+|**2026-11-27**|**Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography**|William Gay et.al.|[link](http://arxiv.org/abs/2611.37771v1)|null|
+|**2026-11-27**|**AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards**|Magdalena Trędowicz et.al.|[link](http://arxiv.org/abs/2611.37752v1)|null|
+|**2026-11-27**|**Spacelike graphs with prescribed mean curvature and capillary boundary datum**|Lorenzo Maniscalco et.al.|[link](http://arxiv.org/abs/2611.37745v1)|null|
+|**2026-11-27**|**Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution**|Haojia Zhang et.al.|[link](http://arxiv.org/abs/2611.37738v1)|null|
+|**2026-11-27**|**Reinforcement Learning for VLAs Requires Updating Only a Single Layer**|Yueru Jia et.al.|[link](http://arxiv.org/abs/2611.37735v1)|null|
 |**2026-11-25**|**MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects**|Wen Ying et.al.|[link](http://arxiv.org/abs/2611.34945v1)|null|
 |**2026-11-25**|**A Mesh for Every Moment**|Roy Or-El et.al.|[link](http://arxiv.org/abs/2611.34939v1)|**[code](https://github.com/LucasHartman/MayaScript_HouseGenerator)**|
 |**2026-11-25**|**DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation**|Agelos Kratimenos et.al.|[link](http://arxiv.org/abs/2611.34931v1)|null|
@@ -4253,6 +4273,10 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-11-27**|**Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration**|Songyun Qu et.al.|[link](http://arxiv.org/abs/2611.37166v1)|null|
+|**2026-11-26**|**cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs**|Joshua Park et.al.|[link](http://arxiv.org/abs/2611.36424v1)|null|
+|**2026-11-26**|**Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval**|Shubham Barmase et.al.|[link](http://arxiv.org/abs/2611.36196v1)|null|
+|**2026-11-26**|**Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation**|Gaoshan Bi et.al.|[link](http://arxiv.org/abs/2611.35357v1)|null|
 |**2026-11-25**|**PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models**|Md Adnan Faisal Hossain et.al.|[link](http://arxiv.org/abs/2611.33839v1)|null|
 |**2026-11-24**|**Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models**|Piotr Kubaty et.al.|[link](http://arxiv.org/abs/2611.33009v1)|null|
 |**2026-11-24**|**CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution**|Iman Marivani et.al.|[link](http://arxiv.org/abs/2611.32144v1)|null|
@@ -5215,6 +5239,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-11-27**|**Formalizing a Syntax-Directed Graph Rewriting Language in Rocq**|Naoki Yamamoto et.al.|[link](http://arxiv.org/abs/2611.37927v1)|null|
+|**2026-11-27**|**Generative Ising Models on a Quantum Annealer**|Nicolas Armando Cabrera Carpio et.al.|[link](http://arxiv.org/abs/2611.37899v1)|null|
+|**2026-11-27**|**InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views**|Katharina Schmid et.al.|[link](http://arxiv.org/abs/2611.37891v1)|null|
+|**2026-11-27**|**An evaluation of spectral zeta functions of metric graphs at any integer argument**|Jay Jorgenson et.al.|[link](http://arxiv.org/abs/2611.37890v1)|null|
+|**2026-11-27**|**The fate of universal tightness for critical Gaussian free field clusters**|Wen Zhang et.al.|[link](http://arxiv.org/abs/2611.37885v1)|null|
+|**2026-11-27**|**Exploring the Potential of Multi-objective Optimization for Single-task Model Learning**|Rasa Khosrowshahli et.al.|[link](http://arxiv.org/abs/2611.37884v1)|null|
+|**2026-11-27**|**Transitions in optimal matchings with concave costs on the line**|Grigorii Buklei et.al.|[link](http://arxiv.org/abs/2611.37875v1)|null|
+|**2026-11-27**|**Solution to a problem on sequences of clique isolation numbers**|Peter Borg et.al.|[link](http://arxiv.org/abs/2611.37864v1)|null|
+|**2026-11-27**|**Learning Privately from Graphs: Privacy Amplification via Structured Subsampling**|Amit Saha et.al.|[link](http://arxiv.org/abs/2611.37840v1)|null|
+|**2026-11-27**|**New Parameterized Upper Bounds for All-Pairs Shortest Path and Lowest Common Ancestor in DAGs**|Ersel Hengirmen et.al.|[link](http://arxiv.org/abs/2611.37835v1)|null|
+|**2026-11-27**|**Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching**|Jonas Teufel et.al.|[link](http://arxiv.org/abs/2611.37801v1)|null|
+|**2026-11-27**|**Network Effects in Randomized Experiments: Simulations at Scale**|Márton Trencséni et.al.|[link](http://arxiv.org/abs/2611.37800v1)|null|
+|**2026-11-27**|**On the inverse Galois problem for domination polynomials**|José Luis Cosme-Álvarez et.al.|[link](http://arxiv.org/abs/2611.37797v1)|null|
+|**2026-11-27**|**Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors**|Zhengyang Wang et.al.|[link](http://arxiv.org/abs/2611.37796v1)|null|
+|**2026-11-27**|**Near-Optimal Embedding of Quantum Circuits into Graph State**|Kengo Takemura et.al.|[link](http://arxiv.org/abs/2611.37778v1)|null|
+|**2026-11-27**|**Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents**|Jean Martins et.al.|[link](http://arxiv.org/abs/2611.37761v1)|null|
+|**2026-11-27**|**An Alon-Tarsi Analogue Of Ohba's Theorem**|Witold Sikora et.al.|[link](http://arxiv.org/abs/2611.37757v1)|null|
+|**2026-11-27**|**Testing stemmata against the evidence: Exact optimisation, evidence maps and Bédier's question**|Christophe Jurczak et.al.|[link](http://arxiv.org/abs/2611.37754v1)|null|
+|**2026-11-27**|**AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards**|Magdalena Trędowicz et.al.|[link](http://arxiv.org/abs/2611.37752v1)|null|
+|**2026-11-27**|**Spacelike graphs with prescribed mean curvature and capillary boundary datum**|Lorenzo Maniscalco et.al.|[link](http://arxiv.org/abs/2611.37745v1)|null|
 |**2026-11-25**|**A Mesh for Every Moment**|Roy Or-El et.al.|[link](http://arxiv.org/abs/2611.34939v1)|null|
 |**2026-11-25**|**DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation**|Agelos Kratimenos et.al.|[link](http://arxiv.org/abs/2611.34931v1)|null|
 |**2026-11-25**|**Linear Single-Source Shortest Path, Almost**|Iman Gholami et.al.|[link](http://arxiv.org/abs/2611.34911v1)|null|
@@ -8981,6 +9025,15 @@
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
 |**2009-10-31**|**Finite Size Scaling of Domain Chaos**|M. C. Cross et.al.|[link](http://arxiv.org/abs/nlin/0011048v1)|null|
+|**2026-11-27**|**Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents**|Jean Martins et.al.|[link](http://arxiv.org/abs/2611.37761v1)|null|
+|**2026-11-27**|**Spatial Generalization of Satellite Image Time Series Foundation Models: Role of Auxiliary Variables as Inputs or Targets in Vegetation Type Mapping**|Sarah Brood et.al.|[link](http://arxiv.org/abs/2611.37724v1)|null|
+|**2026-11-27**|**Situated Memory for Future Agent Decisions: Roles, Value, and Feedback**|Zhibao Chen et.al.|[link](http://arxiv.org/abs/2611.37601v1)|null|
+|**2026-11-27**|**Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation**|Naser Al-Obeidat et.al.|[link](http://arxiv.org/abs/2611.37182v1)|null|
+|**2026-11-27**|**IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection**|Mengjie Cao et.al.|[link](http://arxiv.org/abs/2611.37092v1)|null|
+|**2026-11-26**|**Machine Learning-Driven RAG System Design**|Anastasia Orlova et.al.|[link](http://arxiv.org/abs/2611.36150v1)|null|
+|**2026-11-26**|**GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains**|Shufan Cheng et.al.|[link](http://arxiv.org/abs/2611.36058v1)|null|
+|**2026-11-26**|**Abstention is not Refusal, But It Affects Safety of Large Language Models**|Changhoon Lim et.al.|[link](http://arxiv.org/abs/2611.35741v1)|null|
+|**2026-11-26**|**Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning**|Akash Das et.al.|[link](http://arxiv.org/abs/2611.35555v1)|null|
 |**2026-11-25**|**BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer**|Yufei Wang et.al.|[link](http://arxiv.org/abs/2611.34684v1)|null|
 |**2026-11-25**|**Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation**|Yu Ren et.al.|[link](http://arxiv.org/abs/2611.33628v1)|null|
 |**2026-11-25**|**Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory**|Tianmai M. Zhang et.al.|[link](http://arxiv.org/abs/2611.33612v1)|null|
