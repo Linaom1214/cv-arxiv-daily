@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 
 ### ISTD
 
@@ -7,7 +7,7 @@
 |**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[link](http://arxiv.org/abs/2612.11300v1)|null|
 |**2026-12-08**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[link](http://arxiv.org/abs/2612.10663v2)|null|
 |**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[link](http://arxiv.org/abs/2612.10532v1)|null|
-|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|null|
+|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|**[code](https://github.com/hrishikeshh/FAINT)**|
 |**2026-11-19**|**Verifying Before Enhancing: Target Evidence Chain Verification for Infrared Small Target Detection**|Jiayi Zuo et.al.|[link](http://arxiv.org/abs/2611.25724v1)|null|
 |**2026-10-21**|**Seeing through Denoising: Frequency-guided One-step Denoising for Infrared Small Target Detection**|Xuelin Qian et.al.|[link](http://arxiv.org/abs/2610.29361v1)|null|
 |**2026-10-21**|**Traditional and Recent Approaches for Infrared Small Target Detection : Overview, Challenges and Perspectives (Part 2)**|Thierry Bouwmans et.al.|[link](http://arxiv.org/abs/2610.18291v2)|null|
@@ -340,6 +340,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-09**|**Learning to Write Contextualized Visual Memories for Personal AI Agents**|Thao Nguyen et.al.|[link](http://arxiv.org/abs/2612.15489v1)|null|
+|**2026-12-09**|**MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**|Yongjun He et.al.|[link](http://arxiv.org/abs/2612.15467v1)|null|
+|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[link](http://arxiv.org/abs/2612.15465v1)|null|
+|**2026-12-09**|**Directed Feedback Vertex Set has No Polynomial Kernel**|Madhumita Kundu et.al.|[link](http://arxiv.org/abs/2612.15451v1)|null|
+|**2026-12-09**|**Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\mathrm{SO}(3)$**|Abdelhamid Tayebi et.al.|[link](http://arxiv.org/abs/2612.15444v1)|null|
+|**2026-12-09**|**Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation**|Tahereh Hasani et.al.|[link](http://arxiv.org/abs/2612.15436v1)|null|
+|**2026-12-09**|**MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems**|Henrik Stooß et.al.|[link](http://arxiv.org/abs/2612.15435v1)|null|
+|**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[link](http://arxiv.org/abs/2612.15402v1)|null|
+|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|
+|**2026-12-09**|**Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets**|Jackson C. Turner et.al.|[link](http://arxiv.org/abs/2612.15365v1)|null|
+|**2026-12-09**|**Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology**|Ahmed Shokry et.al.|[link](http://arxiv.org/abs/2612.15363v1)|null|
+|**2026-12-09**|**PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data**|Juan Esteban Vargas et.al.|[link](http://arxiv.org/abs/2612.15360v1)|null|
+|**2026-12-09**|**Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions**|Santiago Rubio et.al.|[link](http://arxiv.org/abs/2612.15342v1)|null|
+|**2026-12-09**|**How a quantum repeller is built**|Leonardo Ermann et.al.|[link](http://arxiv.org/abs/2612.15327v1)|null|
+|**2026-12-09**|**Activation Steering and the Dynamics of Language Model Sampling**|Magamed Taimeskhanov et.al.|[link](http://arxiv.org/abs/2612.15310v1)|null|
+|**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[link](http://arxiv.org/abs/2612.15289v1)|null|
+|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|
+|**2026-12-09**|**Celestial Veneziano Amplitudes**|Pongwit Srisangyingcharoen et.al.|[link](http://arxiv.org/abs/2612.15273v1)|null|
+|**2026-12-09**|**Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**|Zhuoru Ma et.al.|[link](http://arxiv.org/abs/2612.15211v1)|null|
+|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Jianyu Wang et.al.|[link](http://arxiv.org/abs/2612.15208v1)|null|
 |**2026-12-08**|**TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images**|Xiaoyu Liu et.al.|[link](http://arxiv.org/abs/2612.13699v1)|null|
 |**2026-12-08**|**DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs**|Adrian E. Bayer et.al.|[link](http://arxiv.org/abs/2612.13687v1)|null|
 |**2026-12-08**|**Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation**|Niladri Shekhar Dutt et.al.|[link](http://arxiv.org/abs/2612.13678v1)|null|
@@ -4397,6 +4417,7 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-09**|**RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation**|Yiming Chen et.al.|[link](http://arxiv.org/abs/2612.14907v1)|null|
 |**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Shijun Shi et.al.|[link](http://arxiv.org/abs/2612.13492v1)|null|
 |**2026-12-08**|**DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection**|Junyeop Cha et.al.|[link](http://arxiv.org/abs/2612.12477v1)|null|
 |**2026-12-07**|**Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective**|Xiucai Ding et.al.|[link](http://arxiv.org/abs/2612.12142v1)|null|
@@ -5393,6 +5414,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-09**|**Strong edge coloring of bipartite graphs with restricted Ore-degree**|Eshal Adnan et.al.|[link](http://arxiv.org/abs/2612.15484v1)|null|
+|**2026-12-09**|**A deterministic $2$-approximation via linear programming for directed feedback vertex sets in tournaments**|Ebrahim Ghorbani et.al.|[link](http://arxiv.org/abs/2612.15472v1)|null|
+|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[link](http://arxiv.org/abs/2612.15465v1)|null|
+|**2026-12-09**|**Parameterized Complexity of Cutwidth and Imbalance**|Klara Jacobsen et.al.|[link](http://arxiv.org/abs/2612.15461v1)|null|
+|**2026-12-09**|**Directed Feedback Vertex Set has No Polynomial Kernel**|Madhumita Kundu et.al.|[link](http://arxiv.org/abs/2612.15451v1)|null|
+|**2026-12-09**|**Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics**|Aurora Rossi et.al.|[link](http://arxiv.org/abs/2612.15420v1)|null|
+|**2026-12-09**|**Screened massive expansion of Yang-Mills theory in first-order form**|S. Martins-Filho et.al.|[link](http://arxiv.org/abs/2612.15406v1)|null|
+|**2026-12-09**|**Size-Ramsey for bounded-degree graphs via containers**|Marcelo Campos et.al.|[link](http://arxiv.org/abs/2612.15401v1)|null|
+|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|
+|**2026-12-09**|**HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs**|Lin Yao et.al.|[link](http://arxiv.org/abs/2612.15368v1)|null|
+|**2026-12-09**|**GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks**|Pau Ferrer-Cid et.al.|[link](http://arxiv.org/abs/2612.15355v1)|null|
+|**2026-12-09**|**Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions**|Santiago Rubio et.al.|[link](http://arxiv.org/abs/2612.15342v1)|null|
+|**2026-12-09**|**Effective Resistance in Random Hierarchical Networks**|Ido Galis et.al.|[link](http://arxiv.org/abs/2612.15319v1)|null|
+|**2026-12-09**|**Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function**|Yinan Li et.al.|[link](http://arxiv.org/abs/2612.15316v1)|null|
+|**2026-12-09**|**Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models**|Songhe Wang et.al.|[link](http://arxiv.org/abs/2612.15311v1)|null|
+|**2026-12-09**|**Symmetric Term Sparsity**|Daniel Brosch et.al.|[link](http://arxiv.org/abs/2612.15291v1)|null|
+|**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[link](http://arxiv.org/abs/2612.15289v1)|null|
+|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|
+|**2026-12-09**|**Solid group von Neumann algebras beyond biexactness**|Yanyu Wang et.al.|[link](http://arxiv.org/abs/2612.15272v1)|null|
+|**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[link](http://arxiv.org/abs/2612.15265v1)|null|
 |**2026-12-08**|**Dynamic Edge Orientation in Iterated Logarithmic Time**|Gabriel Marques Domingues et.al.|[link](http://arxiv.org/abs/2612.13679v1)|null|
 |**2026-12-08**|**New Subfactors from Sieving Forests**|Zhengwei Liu et.al.|[link](http://arxiv.org/abs/2612.13671v1)|null|
 |**2026-12-08**|**Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables**|Shu Chi et.al.|[link](http://arxiv.org/abs/2612.13640v1)|null|
@@ -9299,6 +9340,9 @@
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
 |**2009-10-31**|**Finite Size Scaling of Domain Chaos**|M. C. Cross et.al.|[link](http://arxiv.org/abs/nlin/0011048v1)|null|
+|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|
+|**2026-12-09**|**Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation**|Amin Golnari et.al.|[link](http://arxiv.org/abs/2612.15184v1)|null|
+|**2026-12-09**|**Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition**|Tingxun Liu et.al.|[link](http://arxiv.org/abs/2612.14688v1)|null|
 |**2026-12-08**|**Cross-domain equalization for CP-OFDM using two-dimensional reservoir computing**|Vineetha Yogesh et.al.|[link](http://arxiv.org/abs/2612.13606v1)|null|
 |**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[link](http://arxiv.org/abs/2612.13449v1)|null|
 |**2026-12-08**|**Online semi-synthetic fringe projection profilometry (OSS-FPP) for cross-domain learning with 60 experimental sample pairs**|Guanlin Li et.al.|[link](http://arxiv.org/abs/2612.13399v1)|null|

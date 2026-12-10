@@ -185,7 +185,7 @@
     "2612.11300v1": "|**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[link](http://arxiv.org/abs/2612.11300v1)|null|\n",
     "2612.10663v2": "|**2026-12-08**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[link](http://arxiv.org/abs/2612.10663v2)|null|\n",
     "2612.10532v1": "|**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[link](http://arxiv.org/abs/2612.10532v1)|null|\n",
-    "2612.09646v1": "|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|null|\n"
+    "2612.09646v1": "|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|**[code](https://github.com/hrishikeshh/FAINT)**|\n"
   },
   "graph": {
     "2510.17799v1": "|**2025-10-20**|**Dynamic Dyck and Tree Edit Distance: Decompositions and Reductions to String Edit Distance**|Debarati Das et.al.|[link](http://arxiv.org/abs/2510.17799v1)|null|\n",
@@ -4381,7 +4381,27 @@
     "2612.13483v1": "|**2026-12-08**|**General Electromagnetic Reciprocity Theorems in the Frequency and Time Domains**|Arthur D. Yaghjian et.al.|[link](http://arxiv.org/abs/2612.13483v1)|null|\n",
     "2612.13462v1": "|**2026-12-08**|**Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation**|Matthew Tremba et.al.|[link](http://arxiv.org/abs/2612.13462v1)|null|\n",
     "2612.13422v1": "|**2026-12-08**|**From Unstructured Sparsity to Structured Execution for Sparse-Dense Matrix Multiplication on CPUs**|Habib Aouinti et.al.|[link](http://arxiv.org/abs/2612.13422v1)|null|\n",
-    "2612.13403v1": "|**2026-12-08**|**Identifiability of counterfactual physical responses under partial observation**|Tianyi Yu et.al.|[link](http://arxiv.org/abs/2612.13403v1)|null|\n"
+    "2612.13403v1": "|**2026-12-08**|**Identifiability of counterfactual physical responses under partial observation**|Tianyi Yu et.al.|[link](http://arxiv.org/abs/2612.13403v1)|null|\n",
+    "2612.15489v1": "|**2026-12-09**|**Learning to Write Contextualized Visual Memories for Personal AI Agents**|Thao Nguyen et.al.|[link](http://arxiv.org/abs/2612.15489v1)|null|\n",
+    "2612.15467v1": "|**2026-12-09**|**MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**|Yongjun He et.al.|[link](http://arxiv.org/abs/2612.15467v1)|null|\n",
+    "2612.15465v1": "|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[link](http://arxiv.org/abs/2612.15465v1)|null|\n",
+    "2612.15451v1": "|**2026-12-09**|**Directed Feedback Vertex Set has No Polynomial Kernel**|Madhumita Kundu et.al.|[link](http://arxiv.org/abs/2612.15451v1)|null|\n",
+    "2612.15444v1": "|**2026-12-09**|**Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\\mathrm{SO}(3)$**|Abdelhamid Tayebi et.al.|[link](http://arxiv.org/abs/2612.15444v1)|null|\n",
+    "2612.15436v1": "|**2026-12-09**|**Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation**|Tahereh Hasani et.al.|[link](http://arxiv.org/abs/2612.15436v1)|null|\n",
+    "2612.15435v1": "|**2026-12-09**|**MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems**|Henrik Stoo\u00df et.al.|[link](http://arxiv.org/abs/2612.15435v1)|null|\n",
+    "2612.15402v1": "|**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[link](http://arxiv.org/abs/2612.15402v1)|null|\n",
+    "2612.15384v1": "|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|\n",
+    "2612.15365v1": "|**2026-12-09**|**Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets**|Jackson C. Turner et.al.|[link](http://arxiv.org/abs/2612.15365v1)|null|\n",
+    "2612.15363v1": "|**2026-12-09**|**Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology**|Ahmed Shokry et.al.|[link](http://arxiv.org/abs/2612.15363v1)|null|\n",
+    "2612.15360v1": "|**2026-12-09**|**PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data**|Juan Esteban Vargas et.al.|[link](http://arxiv.org/abs/2612.15360v1)|null|\n",
+    "2612.15342v1": "|**2026-12-09**|**Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions**|Santiago Rubio et.al.|[link](http://arxiv.org/abs/2612.15342v1)|null|\n",
+    "2612.15327v1": "|**2026-12-09**|**How a quantum repeller is built**|Leonardo Ermann et.al.|[link](http://arxiv.org/abs/2612.15327v1)|null|\n",
+    "2612.15310v1": "|**2026-12-09**|**Activation Steering and the Dynamics of Language Model Sampling**|Magamed Taimeskhanov et.al.|[link](http://arxiv.org/abs/2612.15310v1)|null|\n",
+    "2612.15289v1": "|**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[link](http://arxiv.org/abs/2612.15289v1)|null|\n",
+    "2612.15279v1": "|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|\n",
+    "2612.15273v1": "|**2026-12-09**|**Celestial Veneziano Amplitudes**|Pongwit Srisangyingcharoen et.al.|[link](http://arxiv.org/abs/2612.15273v1)|null|\n",
+    "2612.15211v1": "|**2026-12-09**|**Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**|Zhuoru Ma et.al.|[link](http://arxiv.org/abs/2612.15211v1)|null|\n",
+    "2612.15208v1": "|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Jianyu Wang et.al.|[link](http://arxiv.org/abs/2612.15208v1)|null|\n"
   },
   "mamba": {
     "2510.17545v1": "|**2025-10-20**|**TrajMamba: An Efficient and Semantic-rich Vehicle Trajectory Pre-training Model**|Yichen Liu et.al.|[link](http://arxiv.org/abs/2510.17545v1)|null|\n",
@@ -5374,7 +5394,8 @@
     "2612.08974v1": "|**2026-12-05**|**Region-aware Hilbert-ordered Vision Mamba for radiology report generation**|Khan Ziaullah et.al.|[link](http://arxiv.org/abs/2612.08974v1)|null|\n",
     "2612.08487v1": "|**2026-12-05**|**PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification**|Wanglong Lu et.al.|[link](http://arxiv.org/abs/2612.08487v1)|null|\n",
     "2612.03628v2": "|**2026-12-07**|**EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing**|Dipon Kumar Ghosh et.al.|[link](http://arxiv.org/abs/2612.03628v2)|null|\n",
-    "2612.02712v2": "|**2026-12-04**|**Language as a First-Class Citizen in Multimodal Representation Learning**|Yipeng Sun et.al.|[link](http://arxiv.org/abs/2612.02712v2)|null|\n"
+    "2612.02712v2": "|**2026-12-04**|**Language as a First-Class Citizen in Multimodal Representation Learning**|Yipeng Sun et.al.|[link](http://arxiv.org/abs/2612.02712v2)|null|\n",
+    "2612.14907v1": "|**2026-12-09**|**RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation**|Yiming Chen et.al.|[link](http://arxiv.org/abs/2612.14907v1)|null|\n"
   },
   "graph-seg": {
     "2510.21700v1": "|**2025-10-24**|**O(1)-Distortion Planar Emulators for String Graphs**|Hsien-Chih Chang et.al.|[link](http://arxiv.org/abs/2510.21700v1)|null|\n",
@@ -9276,7 +9297,27 @@
     "2612.13418v1": "|**2026-12-08**|**On the Complexity of Forcing and Anti-Forcing Parameters of Graphs**|Huazhong L\u00fc et.al.|[link](http://arxiv.org/abs/2612.13418v1)|null|\n",
     "2612.13406v1": "|**2026-12-08**|**After ETH: Subexponential Parameterized Algorithms for Undirected Paths and Cycles**|Ajaykrishnan E S et.al.|[link](http://arxiv.org/abs/2612.13406v1)|null|\n",
     "2612.13403v1": "|**2026-12-08**|**Identifiability of counterfactual physical responses under partial observation**|Tianyi Yu et.al.|[link](http://arxiv.org/abs/2612.13403v1)|null|\n",
-    "2612.13398v1": "|**2026-12-08**|**Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand**|Zhe Liu et.al.|[link](http://arxiv.org/abs/2612.13398v1)|null|\n"
+    "2612.13398v1": "|**2026-12-08**|**Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand**|Zhe Liu et.al.|[link](http://arxiv.org/abs/2612.13398v1)|null|\n",
+    "2612.15484v1": "|**2026-12-09**|**Strong edge coloring of bipartite graphs with restricted Ore-degree**|Eshal Adnan et.al.|[link](http://arxiv.org/abs/2612.15484v1)|null|\n",
+    "2612.15472v1": "|**2026-12-09**|**A deterministic $2$-approximation via linear programming for directed feedback vertex sets in tournaments**|Ebrahim Ghorbani et.al.|[link](http://arxiv.org/abs/2612.15472v1)|null|\n",
+    "2612.15465v1": "|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[link](http://arxiv.org/abs/2612.15465v1)|null|\n",
+    "2612.15461v1": "|**2026-12-09**|**Parameterized Complexity of Cutwidth and Imbalance**|Klara Jacobsen et.al.|[link](http://arxiv.org/abs/2612.15461v1)|null|\n",
+    "2612.15451v1": "|**2026-12-09**|**Directed Feedback Vertex Set has No Polynomial Kernel**|Madhumita Kundu et.al.|[link](http://arxiv.org/abs/2612.15451v1)|null|\n",
+    "2612.15420v1": "|**2026-12-09**|**Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics**|Aurora Rossi et.al.|[link](http://arxiv.org/abs/2612.15420v1)|null|\n",
+    "2612.15406v1": "|**2026-12-09**|**Screened massive expansion of Yang-Mills theory in first-order form**|S. Martins-Filho et.al.|[link](http://arxiv.org/abs/2612.15406v1)|null|\n",
+    "2612.15401v1": "|**2026-12-09**|**Size-Ramsey for bounded-degree graphs via containers**|Marcelo Campos et.al.|[link](http://arxiv.org/abs/2612.15401v1)|null|\n",
+    "2612.15384v1": "|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|\n",
+    "2612.15368v1": "|**2026-12-09**|**HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs**|Lin Yao et.al.|[link](http://arxiv.org/abs/2612.15368v1)|null|\n",
+    "2612.15355v1": "|**2026-12-09**|**GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks**|Pau Ferrer-Cid et.al.|[link](http://arxiv.org/abs/2612.15355v1)|null|\n",
+    "2612.15342v1": "|**2026-12-09**|**Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions**|Santiago Rubio et.al.|[link](http://arxiv.org/abs/2612.15342v1)|null|\n",
+    "2612.15319v1": "|**2026-12-09**|**Effective Resistance in Random Hierarchical Networks**|Ido Galis et.al.|[link](http://arxiv.org/abs/2612.15319v1)|null|\n",
+    "2612.15316v1": "|**2026-12-09**|**Entanglement-assisted Shannon capacity can be smaller than the Lov\u00e1sz theta function**|Yinan Li et.al.|[link](http://arxiv.org/abs/2612.15316v1)|null|\n",
+    "2612.15311v1": "|**2026-12-09**|**Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models**|Songhe Wang et.al.|[link](http://arxiv.org/abs/2612.15311v1)|null|\n",
+    "2612.15291v1": "|**2026-12-09**|**Symmetric Term Sparsity**|Daniel Brosch et.al.|[link](http://arxiv.org/abs/2612.15291v1)|null|\n",
+    "2612.15289v1": "|**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[link](http://arxiv.org/abs/2612.15289v1)|null|\n",
+    "2612.15279v1": "|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|\n",
+    "2612.15272v1": "|**2026-12-09**|**Solid group von Neumann algebras beyond biexactness**|Yanyu Wang et.al.|[link](http://arxiv.org/abs/2612.15272v1)|null|\n",
+    "2612.15265v1": "|**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[link](http://arxiv.org/abs/2612.15265v1)|null|\n"
   },
   "Cross": {
     "2510.21635v1": "|**2025-10-24**|**DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning**|Ziqi Gao et.al.|[link](http://arxiv.org/abs/2510.21635v1)|null|\n",
@@ -10948,6 +10989,9 @@
     "2612.08801v1": "|**2026-12-05**|**RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs**|Chundong Liang et.al.|[link](http://arxiv.org/abs/2612.08801v1)|null|\n",
     "2612.08724v1": "|**2026-12-05**|**Foundation Model Challenge for Ultrasound Image Analysis**|Jieyun Bai et.al.|[link](http://arxiv.org/abs/2612.08724v1)|null|\n",
     "2612.08231v1": "|**2026-12-04**|**Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing**|Nicholas Milikich et.al.|[link](http://arxiv.org/abs/2612.08231v1)|null|\n",
-    "2612.08185v1": "|**2026-12-04**|**When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation**|Jianfeng Zhao et.al.|[link](http://arxiv.org/abs/2612.08185v1)|null|\n"
+    "2612.08185v1": "|**2026-12-04**|**When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation**|Jianfeng Zhao et.al.|[link](http://arxiv.org/abs/2612.08185v1)|null|\n",
+    "2612.15384v1": "|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|\n",
+    "2612.15184v1": "|**2026-12-09**|**Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation**|Amin Golnari et.al.|[link](http://arxiv.org/abs/2612.15184v1)|null|\n",
+    "2612.14688v1": "|**2026-12-09**|**Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition**|Tingxun Liu et.al.|[link](http://arxiv.org/abs/2612.14688v1)|null|\n"
   }
 }
