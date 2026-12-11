@@ -185,7 +185,9 @@
     "2612.11300v1": "|**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[link](http://arxiv.org/abs/2612.11300v1)|null|\n",
     "2612.10663v2": "|**2026-12-08**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[link](http://arxiv.org/abs/2612.10663v2)|null|\n",
     "2612.10532v1": "|**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[link](http://arxiv.org/abs/2612.10532v1)|null|\n",
-    "2612.09646v1": "|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|**[code](https://github.com/hrishikeshh/FAINT)**|\n"
+    "2612.09646v1": "|**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[link](http://arxiv.org/abs/2612.09646v1)|**[code](https://github.com/hrishikeshh/FAINT)**|\n",
+    "2612.16212v1": "|**2026-12-10**|**IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[link](http://arxiv.org/abs/2612.16212v1)|null|\n",
+    "2612.10663v3": "|**2026-12-10**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[link](http://arxiv.org/abs/2612.10663v3)|null|\n"
   },
   "graph": {
     "2510.17799v1": "|**2025-10-20**|**Dynamic Dyck and Tree Edit Distance: Decompositions and Reductions to String Edit Distance**|Debarati Das et.al.|[link](http://arxiv.org/abs/2510.17799v1)|null|\n",
@@ -4401,7 +4403,27 @@
     "2612.15279v1": "|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|\n",
     "2612.15273v1": "|**2026-12-09**|**Celestial Veneziano Amplitudes**|Pongwit Srisangyingcharoen et.al.|[link](http://arxiv.org/abs/2612.15273v1)|null|\n",
     "2612.15211v1": "|**2026-12-09**|**Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**|Zhuoru Ma et.al.|[link](http://arxiv.org/abs/2612.15211v1)|null|\n",
-    "2612.15208v1": "|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Jianyu Wang et.al.|[link](http://arxiv.org/abs/2612.15208v1)|null|\n"
+    "2612.15208v1": "|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Jianyu Wang et.al.|[link](http://arxiv.org/abs/2612.15208v1)|null|\n",
+    "2612.17325v1": "|**2026-12-10**|**An efficient quantum Fourier transform over the symmetric group**|Joel Rajakumar et.al.|[link](http://arxiv.org/abs/2612.17325v1)|null|\n",
+    "2612.17316v1": "|**2026-12-10**|**VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization**|Gayatri Deshmukh et.al.|[link](http://arxiv.org/abs/2612.17316v1)|null|\n",
+    "2612.17315v1": "|**2026-12-10**|**Optimal Verification of Graph States with Minimal Measurement Settings**|Chaoxu Li et.al.|[link](http://arxiv.org/abs/2612.17315v1)|null|\n",
+    "2612.17263v1": "|**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[link](http://arxiv.org/abs/2612.17263v1)|null|\n",
+    "2612.17248v1": "|**2026-12-10**|**A Global Census of the M81 Group Stellar Halo out to the Virial Radius with Euclid**|Eric F. Bell et.al.|[link](http://arxiv.org/abs/2612.17248v1)|null|\n",
+    "2612.17245v1": "|**2026-12-10**|**Reconfiguration of acyclic sets in tournaments**|Manoj Belavadi et.al.|[link](http://arxiv.org/abs/2612.17245v1)|null|\n",
+    "2612.17219v1": "|**2026-12-10**|**A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group**|R. Lakshmi Lavanya et.al.|[link](http://arxiv.org/abs/2612.17219v1)|null|\n",
+    "2612.17216v1": "|**2026-12-10**|**A Variational Approach to Elastic Curve Optimization on Deforming Surfaces**|Tom Franke et.al.|[link](http://arxiv.org/abs/2612.17216v1)|null|\n",
+    "2612.17201v1": "|**2026-12-10**|**RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration**|Huiguo He et.al.|[link](http://arxiv.org/abs/2612.17201v1)|null|\n",
+    "2612.17180v1": "|**2026-12-10**|**SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering**|Naixuan Huang et.al.|[link](http://arxiv.org/abs/2612.17180v1)|null|\n",
+    "2612.17177v1": "|**2026-12-10**|**Cauchy-Riemann Regularization for Extrapolation and Structured Representations**|Marina Barannikov et.al.|[link](http://arxiv.org/abs/2612.17177v1)|null|\n",
+    "2612.17165v1": "|**2026-12-10**|**T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification**|Sivaprakash Kumma Mani et.al.|[link](http://arxiv.org/abs/2612.17165v1)|null|\n",
+    "2612.17160v1": "|**2026-12-10**|**An amodal code for occluded objects emerges in primate visual cortex**|Wenxuan Guo et.al.|[link](http://arxiv.org/abs/2612.17160v1)|null|\n",
+    "2612.17155v1": "|**2026-12-10**|**Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression**|Thomas Anato et.al.|[link](http://arxiv.org/abs/2612.17155v1)|null|\n",
+    "2612.17140v1": "|**2026-12-10**|**Gabor transform on the two-sphere: covariant positive quantization and optimal windows**|Romain Murenzi et.al.|[link](http://arxiv.org/abs/2612.17140v1)|null|\n",
+    "2612.17108v1": "|**2026-12-10**|**Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic**|\u00d3scar Marzal Bard\u00f3n et.al.|[link](http://arxiv.org/abs/2612.17108v1)|null|\n",
+    "2612.17098v1": "|**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[link](http://arxiv.org/abs/2612.17098v1)|null|\n",
+    "2612.17090v1": "|**2026-12-10**|**Cluster realization of $q$-Painlev\u00e9 symmetries revisited**|Yuma Mizuno et.al.|[link](http://arxiv.org/abs/2612.17090v1)|null|\n",
+    "2612.17084v1": "|**2026-12-10**|**Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models**|Curtis Siemens et.al.|[link](http://arxiv.org/abs/2612.17084v1)|null|\n",
+    "2612.17080v1": "|**2026-12-10**|**LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers**|Jiayu Qin et.al.|[link](http://arxiv.org/abs/2612.17080v1)|null|\n"
   },
   "mamba": {
     "2510.17545v1": "|**2025-10-20**|**TrajMamba: An Efficient and Semantic-rich Vehicle Trajectory Pre-training Model**|Yichen Liu et.al.|[link](http://arxiv.org/abs/2510.17545v1)|null|\n",
@@ -5395,7 +5417,11 @@
     "2612.08487v1": "|**2026-12-05**|**PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification**|Wanglong Lu et.al.|[link](http://arxiv.org/abs/2612.08487v1)|null|\n",
     "2612.03628v2": "|**2026-12-07**|**EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing**|Dipon Kumar Ghosh et.al.|[link](http://arxiv.org/abs/2612.03628v2)|null|\n",
     "2612.02712v2": "|**2026-12-04**|**Language as a First-Class Citizen in Multimodal Representation Learning**|Yipeng Sun et.al.|[link](http://arxiv.org/abs/2612.02712v2)|null|\n",
-    "2612.14907v1": "|**2026-12-09**|**RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation**|Yiming Chen et.al.|[link](http://arxiv.org/abs/2612.14907v1)|null|\n"
+    "2612.14907v1": "|**2026-12-09**|**RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation**|Yiming Chen et.al.|[link](http://arxiv.org/abs/2612.14907v1)|null|\n",
+    "2612.17076v1": "|**2026-12-10**|**Accurate Battery Health Estimation with Uncertainty Awareness**|Amira Bellali et.al.|[link](http://arxiv.org/abs/2612.17076v1)|null|\n",
+    "2612.16417v1": "|**2026-12-10**|**Activity Recognition Using Multimodal Data and Artificial Intelligence: Application to the Detection of the Impact Moment in Human Falls**|Tresor Y. Koffi et.al.|[link](http://arxiv.org/abs/2612.16417v1)|null|\n",
+    "2612.15938v1": "|**2026-12-10**|**Recurrent Vision in Parallel: Spectral Convolutional State Space Models**|Drew Linsley et.al.|[link](http://arxiv.org/abs/2612.15938v1)|null|\n",
+    "2612.10663v3": "|**2026-12-10**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[link](http://arxiv.org/abs/2612.10663v3)|null|\n"
   },
   "graph-seg": {
     "2510.21700v1": "|**2025-10-24**|**O(1)-Distortion Planar Emulators for String Graphs**|Hsien-Chih Chang et.al.|[link](http://arxiv.org/abs/2510.21700v1)|null|\n",
@@ -9317,7 +9343,27 @@
     "2612.15289v1": "|**2026-12-09**|**Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts**|Klara Reichard et.al.|[link](http://arxiv.org/abs/2612.15289v1)|null|\n",
     "2612.15279v1": "|**2026-12-09**|**Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation**|Yutong Yang et.al.|[link](http://arxiv.org/abs/2612.15279v1)|null|\n",
     "2612.15272v1": "|**2026-12-09**|**Solid group von Neumann algebras beyond biexactness**|Yanyu Wang et.al.|[link](http://arxiv.org/abs/2612.15272v1)|null|\n",
-    "2612.15265v1": "|**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[link](http://arxiv.org/abs/2612.15265v1)|null|\n"
+    "2612.15265v1": "|**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[link](http://arxiv.org/abs/2612.15265v1)|null|\n",
+    "2612.17329v1": "|**2026-12-10**|**Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number**|Roman Pervutinskiy et.al.|[link](http://arxiv.org/abs/2612.17329v1)|null|\n",
+    "2612.17316v1": "|**2026-12-10**|**VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization**|Gayatri Deshmukh et.al.|[link](http://arxiv.org/abs/2612.17316v1)|null|\n",
+    "2612.17315v1": "|**2026-12-10**|**Optimal Verification of Graph States with Minimal Measurement Settings**|Chaoxu Li et.al.|[link](http://arxiv.org/abs/2612.17315v1)|null|\n",
+    "2612.17292v1": "|**2026-12-10**|**Sparse halves above one third**|Cesar Bispo et.al.|[link](http://arxiv.org/abs/2612.17292v1)|null|\n",
+    "2612.17270v1": "|**2026-12-10**|**Necessary and sufficient graphical conditions for front-door identification of interventional distributions**|Francesco Freni et.al.|[link](http://arxiv.org/abs/2612.17270v1)|null|\n",
+    "2612.17262v1": "|**2026-12-10**|**Combinatorial grammar without lexical conservation in the Voynich codex**|Per E. Kummervold et.al.|[link](http://arxiv.org/abs/2612.17262v1)|null|\n",
+    "2612.17245v1": "|**2026-12-10**|**Reconfiguration of acyclic sets in tournaments**|Manoj Belavadi et.al.|[link](http://arxiv.org/abs/2612.17245v1)|null|\n",
+    "2612.17240v1": "|**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[link](http://arxiv.org/abs/2612.17240v1)|null|\n",
+    "2612.17231v1": "|**2026-12-10**|**Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents**|Akshat Pandey et.al.|[link](http://arxiv.org/abs/2612.17231v1)|null|\n",
+    "2612.17200v1": "|**2026-12-10**|**Weighted Treewidth on Minor-Free Graphs: Combinatorics and Approximation**|D\u00e1niel Marx et.al.|[link](http://arxiv.org/abs/2612.17200v1)|null|\n",
+    "2612.17196v1": "|**2026-12-10**|**Exact Activation Boundaries and Robust Certification of Genuine Multipartite Steering**|Pritam Roy et.al.|[link](http://arxiv.org/abs/2612.17196v1)|null|\n",
+    "2612.17184v1": "|**2026-12-10**|**Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems**|Md Tahmid Rashid et.al.|[link](http://arxiv.org/abs/2612.17184v1)|null|\n",
+    "2612.17165v1": "|**2026-12-10**|**T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification**|Sivaprakash Kumma Mani et.al.|[link](http://arxiv.org/abs/2612.17165v1)|null|\n",
+    "2612.17153v1": "|**2026-12-10**|**Gap Sets for the Spectra of Regular Graphs and Expanders**|Mutasim Mim et.al.|[link](http://arxiv.org/abs/2612.17153v1)|null|\n",
+    "2612.17129v1": "|**2026-12-10**|**Unbiased Permanent Estimation via Wavefront Belief Propagation**|Zehao Chen et.al.|[link](http://arxiv.org/abs/2612.17129v1)|null|\n",
+    "2612.17124v1": "|**2026-12-10**|**RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems**|Yuanyuan Liu et.al.|[link](http://arxiv.org/abs/2612.17124v1)|null|\n",
+    "2612.17121v1": "|**2026-12-10**|**When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs**|Ruiqi Liu et.al.|[link](http://arxiv.org/abs/2612.17121v1)|null|\n",
+    "2612.17118v1": "|**2026-12-10**|**Strong convergence of the degree regular block model by the polynomial method**|Lewis Bowen et.al.|[link](http://arxiv.org/abs/2612.17118v1)|null|\n",
+    "2612.17108v1": "|**2026-12-10**|**Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic**|\u00d3scar Marzal Bard\u00f3n et.al.|[link](http://arxiv.org/abs/2612.17108v1)|null|\n",
+    "2612.17098v1": "|**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[link](http://arxiv.org/abs/2612.17098v1)|null|\n"
   },
   "Cross": {
     "2510.21635v1": "|**2025-10-24**|**DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning**|Ziqi Gao et.al.|[link](http://arxiv.org/abs/2510.21635v1)|null|\n",
@@ -10992,6 +11038,15 @@
     "2612.08185v1": "|**2026-12-04**|**When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation**|Jianfeng Zhao et.al.|[link](http://arxiv.org/abs/2612.08185v1)|null|\n",
     "2612.15384v1": "|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[link](http://arxiv.org/abs/2612.15384v1)|null|\n",
     "2612.15184v1": "|**2026-12-09**|**Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation**|Amin Golnari et.al.|[link](http://arxiv.org/abs/2612.15184v1)|null|\n",
-    "2612.14688v1": "|**2026-12-09**|**Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition**|Tingxun Liu et.al.|[link](http://arxiv.org/abs/2612.14688v1)|null|\n"
+    "2612.14688v1": "|**2026-12-09**|**Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition**|Tingxun Liu et.al.|[link](http://arxiv.org/abs/2612.14688v1)|null|\n",
+    "2612.17312v1": "|**2026-12-10**|**Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning**|Soham Lahiri et.al.|[link](http://arxiv.org/abs/2612.17312v1)|null|\n",
+    "2612.17211v1": "|**2026-12-10**|**Total Least Squares identification of Kernel Dirac structures**|G. J. E. van Otterdijk et.al.|[link](http://arxiv.org/abs/2612.17211v1)|null|\n",
+    "2612.17175v1": "|**2026-12-10**|**Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning**|Georg Thamer Francis et.al.|[link](http://arxiv.org/abs/2612.17175v1)|null|\n",
+    "2612.16931v1": "|**2026-12-10**|**Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation**|Gerard Villarroya-Piqu\u00e9 et.al.|[link](http://arxiv.org/abs/2612.16931v1)|null|\n",
+    "2612.16824v1": "|**2026-12-10**|**When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO**|Iliya Jafarizadeh et.al.|[link](http://arxiv.org/abs/2612.16824v1)|null|\n",
+    "2612.16458v1": "|**2026-12-10**|**GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection**|Haoran Dan et.al.|[link](http://arxiv.org/abs/2612.16458v1)|null|\n",
+    "2612.16016v1": "|**2026-12-10**|**CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection**|Hangxu Fang et.al.|[link](http://arxiv.org/abs/2612.16016v1)|null|\n",
+    "2612.15683v1": "|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[link](http://arxiv.org/abs/2612.15683v1)|null|\n",
+    "2612.15615v1": "|**2026-12-09**|**Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks**|Le Yang et.al.|[link](http://arxiv.org/abs/2612.15615v1)|null|\n"
   }
 }
