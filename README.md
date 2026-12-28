@@ -1,4 +1,4 @@
-## Updated on 2026.12.26
+## Updated on 2026.12.28
 
 ### ISTD
 
@@ -4527,8 +4527,8 @@
 |**2026-12-24**|**Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction**|Pritam Bikram et.al.|[link](http://arxiv.org/abs/2612.40837v1)|null|
 |**2026-12-24**|**Shape-and-Boundary-Aware Mamba with Multi-Phase Dynamic Scanning for Diffuse Chorioretinal Atrophy Lesion Segmentation**|Yancheng Mo et.al.|[link](http://arxiv.org/abs/2612.40491v1)|null|
 |**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[link](http://arxiv.org/abs/2612.39364v2)|null|
-|**2026-12-23**|**SERESA: Selective Recurrence Restriction for State Space Duality Acceleration**|Byoungchan Ko et.al.|[link](http://arxiv.org/abs/2612.39043v1)|**[code](https://github.com/cau-hai-lab/SERESA)**|
-|**2026-12-23**|**Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography**|Kangyang Cao et.al.|[link](http://arxiv.org/abs/2612.38935v1)|**[code](https://github.com/ChanAndy/MSTA-Mamba)**|
+|**2026-12-23**|**SERESA: Selective Recurrence Restriction for State Space Duality Acceleration**|Byoungchan Ko et.al.|[link](http://arxiv.org/abs/2612.39043v1)|null|
+|**2026-12-23**|**Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography**|Kangyang Cao et.al.|[link](http://arxiv.org/abs/2612.38935v1)|null|
 |**2026-12-23**|**KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition**|Trong Tran et.al.|[link](http://arxiv.org/abs/2612.38650v1)|null|
 |**2026-12-22**|**Padong: Continuous-Time Wave Sequence Architecture for Asynchronous Trajectories and Oscillatory Systems**|Byunggu Yu et.al.|[link](http://arxiv.org/abs/2612.38462v1)|null|
 |**2026-12-21**|**STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations**|Emilio Vital Brazil et.al.|[link](http://arxiv.org/abs/2612.35090v1)|null|
@@ -5567,7 +5567,7 @@
 |**2026-12-24**|**Degree fluctuations in the dense regime of dynamic scale-free percolation**|Rajat Subhra Hazra et.al.|[link](http://arxiv.org/abs/2612.41422v1)|null|
 |**2026-12-24**|**New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces**|Alessandro Giannoni et.al.|[link](http://arxiv.org/abs/2612.41396v1)|null|
 |**2026-12-24**|**Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism**|Naoki Shibata et.al.|[link](http://arxiv.org/abs/2612.41375v1)|null|
-|**2026-12-24**|**Disease Foundation**|Pedro R. A. S. Bassi et.al.|[link](http://arxiv.org/abs/2612.41372v1)|**[code](https://github.com/Aastha2104/Parkinson-Disease-Prediction)**|
+|**2026-12-24**|**Disease Foundation**|Pedro R. A. S. Bassi et.al.|[link](http://arxiv.org/abs/2612.41372v1)|null|
 |**2026-12-24**|**The stability threshold for colouring reconfiguration**|Wouter Cames van Batenburg et.al.|[link](http://arxiv.org/abs/2612.41364v1)|null|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[link](http://arxiv.org/abs/2612.41358v1)|null|
 |**2026-12-24**|**On graphs with maximum total $k$-clique isolation number**|Wei Xiao et.al.|[link](http://arxiv.org/abs/2612.41321v1)|null|
@@ -9585,16 +9585,16 @@
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
 |**2009-10-31**|**Finite Size Scaling of Domain Chaos**|M. C. Cross et.al.|[link](http://arxiv.org/abs/nlin/0011048v1)|null|
-|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[link](http://arxiv.org/abs/2612.41450v1)|**[code](https://github.com/AgentExams/RSIBench)**|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[link](http://arxiv.org/abs/2612.41450v1)|null|
 |**2026-12-24**|**Polarized Prior Guided Diffusion Model for Underwater Image Restoration**|Jiqing Zhang et.al.|[link](http://arxiv.org/abs/2612.40681v1)|null|
 |**2026-12-24**|**Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models**|Liyang Yang et.al.|[link](http://arxiv.org/abs/2612.40557v1)|null|
 |**2026-12-24**|**Blink's Awakening: A Recipe for Fast Static Embedding Models**|Stéphan Tulkens et.al.|[link](http://arxiv.org/abs/2612.40504v1)|null|
-|**2026-12-24**|**Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence**|Yuzhe Sun et.al.|[link](http://arxiv.org/abs/2612.40468v1)|**[code](https://github.com/hityzsun/OpenMapTrust)**|
+|**2026-12-24**|**Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence**|Yuzhe Sun et.al.|[link](http://arxiv.org/abs/2612.40468v1)|null|
 |**2026-12-23**|**On the Transmission of Image Quality Cues in Vision Encoders**|Jiangcan Jia et.al.|[link](http://arxiv.org/abs/2612.39597v1)|null|
 |**2026-12-23**|**Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning**|Yaoxin Wu et.al.|[link](http://arxiv.org/abs/2612.39379v1)|null|
 |**2026-12-23**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[link](http://arxiv.org/abs/2612.39371v1)|null|
 |**2026-12-23**|**AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions**|Kexian Liu et.al.|[link](http://arxiv.org/abs/2612.38674v1)|null|
-|**2026-12-23**|**RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception**|Jeongtae Kim et.al.|[link](http://arxiv.org/abs/2612.38470v1)|**[code](https://github.com/shdragron/RoboGeo)**|
+|**2026-12-23**|**RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception**|Jeongtae Kim et.al.|[link](http://arxiv.org/abs/2612.38470v1)|null|
 |**2026-12-23**|**2CWAIL: Disentangling Suboptimality from Dynamics Mismatch in Cross-Domain Imitation Learning**|Ngoc Minh Luu et.al.|[link](http://arxiv.org/abs/2612.38318v1)|null|
 |**2026-12-23**|**Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency**|Sukbin Lim et.al.|[link](http://arxiv.org/abs/2612.38093v1)|null|
 |**2026-12-23**|**LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model**|Yurou Liu et.al.|[link](http://arxiv.org/abs/2612.37338v2)|null|
