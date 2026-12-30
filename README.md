@@ -1,9 +1,11 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.30
 
 ### ISTD
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-29**|**Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence**|Wen Guo et.al.|[link](http://arxiv.org/abs/2612.46534v1)|null|
+|**2026-12-26**|**Infrared Small Target Tracking under Arbitrary One-to-Many Separation**|Fei Feng et.al.|[link](http://arxiv.org/abs/2612.42811v1)|null|
 |**2026-12-23**|**Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method**|Yuji Wang et.al.|[link](http://arxiv.org/abs/2612.38237v1)|null|
 |**2026-12-22**|**IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[link](http://arxiv.org/abs/2612.16212v2)|null|
 |**2026-12-10**|**IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[link](http://arxiv.org/abs/2612.16212v1)|null|
@@ -345,6 +347,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-29**|**Toner: Improving Muon and AdamW with Input Geometry**|Mohamad Amin Mohamadi et.al.|[link](http://arxiv.org/abs/2612.47176v1)|null|
+|**2026-12-29**|**Exact optimal inference for normal covariance matrices**|José E. Chacón et.al.|[link](http://arxiv.org/abs/2612.47163v1)|null|
+|**2026-12-29**|**Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost**|Hussain Ali Razvi et.al.|[link](http://arxiv.org/abs/2612.47138v1)|null|
+|**2026-12-29**|**Lowering the Word Size for Expected Linear Time Integer Sorting**|Gabriel Marques Domingues et.al.|[link](http://arxiv.org/abs/2612.47126v1)|null|
+|**2026-12-29**|**Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels**|Ahmet Ertuğrul Arık et.al.|[link](http://arxiv.org/abs/2612.47123v1)|null|
+|**2026-12-29**|**Time-optimal control of a rubber curing model**|Alemayehu Adugna Arara et.al.|[link](http://arxiv.org/abs/2612.47108v1)|null|
+|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[link](http://arxiv.org/abs/2612.47103v1)|null|
+|**2026-12-29**|**Global Solutions of the Multidimensional Kuramoto-Sivashinsky-Burgers Equation Beyond the Energy-Critical Dimension: The Brownian-Time Approach in Dimensions One through Fifteen**|Hassan Allouba et.al.|[link](http://arxiv.org/abs/2612.47092v1)|null|
+|**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[link](http://arxiv.org/abs/2612.47085v1)|null|
+|**2026-12-29**|**Rook equivalence and a multisum extension of Sears' $_4φ_3$ transformation**|Samrith Ram et.al.|[link](http://arxiv.org/abs/2612.47082v1)|null|
+|**2026-12-29**|**Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles**|Trishit Mondal et.al.|[link](http://arxiv.org/abs/2612.47032v1)|null|
+|**2026-12-29**|**ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection**|Yifei Li et.al.|[link](http://arxiv.org/abs/2612.47029v1)|null|
+|**2026-12-29**|**Higher Regularity of Bounded Solutions to Nonautonomous Semilinear Wave Equations**|Irina Kmit et.al.|[link](http://arxiv.org/abs/2612.46999v1)|null|
+|**2026-12-29**|**Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework**|Feng Li et.al.|[link](http://arxiv.org/abs/2612.46984v1)|null|
+|**2026-12-29**|**Sharp Fourier decay of fractal measures on space curves in $\mathbb{R}^d$**|Yingyu Zhao et.al.|[link](http://arxiv.org/abs/2612.46961v1)|null|
+|**2026-12-29**|**Recent developments in Particle Flow Calorimetry - A snapshot**|Mary Cruz Fouz et.al.|[link](http://arxiv.org/abs/2612.46960v1)|null|
+|**2026-12-29**|**Orthogonal idempotents and non-symmetric Macdonald polynomials in the affine $0$-Hecke algebra**|Luc Lapointe et.al.|[link](http://arxiv.org/abs/2612.46956v1)|null|
+|**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[link](http://arxiv.org/abs/2612.46953v1)|null|
+|**2026-12-29**|**Mixed-norm estimates for directional operators and rough singular integrals with variable kernels**|Pengfei Lu et.al.|[link](http://arxiv.org/abs/2612.46930v1)|null|
+|**2026-12-29**|**Realization of Qubit-Oscillator State Transfer and Algorithm Primitives on a Programmable Hybrid Quantum Processor**|Xingxin Liu et.al.|[link](http://arxiv.org/abs/2612.46929v1)|null|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[link](http://arxiv.org/abs/2612.41448v1)|null|
 |**2026-12-24**|**Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**|Abdelrahman Elsayed et.al.|[link](http://arxiv.org/abs/2612.41432v1)|null|
 |**2026-12-24**|**Eikonals, Saddles and Observables**|Yuchen Du et.al.|[link](http://arxiv.org/abs/2612.41427v1)|null|
@@ -4522,6 +4544,14 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-29**|**Orbit: State Tracking with Orthogonal and Triangular State-Space Models**|Dennis Rochau et.al.|[link](http://arxiv.org/abs/2612.47027v1)|null|
+|**2026-12-27**|**Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models**|Kavin Ravi et.al.|[link](http://arxiv.org/abs/2612.45397v1)|null|
+|**2026-12-28**|**TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers**|Ziyu Fei et.al.|[link](http://arxiv.org/abs/2612.44947v1)|null|
+|**2026-12-28**|**CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes**|Jiawen Chen et.al.|[link](http://arxiv.org/abs/2612.44429v1)|null|
+|**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[link](http://arxiv.org/abs/2612.43735v2)|null|
+|**2026-12-26**|**AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba**|Dongfang Wang et.al.|[link](http://arxiv.org/abs/2612.42757v1)|null|
+|**2026-12-26**|**What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models**|Nuraj Rimal et.al.|[link](http://arxiv.org/abs/2612.42536v1)|null|
+|**2026-12-24**|**ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill**|Apurba Prasad Padhy et.al.|[link](http://arxiv.org/abs/2612.41482v1)|null|
 |**2026-12-24**|**Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery**|Artem Vrenev et.al.|[link](http://arxiv.org/abs/2612.41051v1)|null|
 |**2026-12-24**|**SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models**|Apurba Prasad Padhy et.al.|[link](http://arxiv.org/abs/2612.40980v1)|null|
 |**2026-12-24**|**Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction**|Pritam Bikram et.al.|[link](http://arxiv.org/abs/2612.40837v1)|null|
@@ -4531,6 +4561,7 @@
 |**2026-12-23**|**Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography**|Kangyang Cao et.al.|[link](http://arxiv.org/abs/2612.38935v1)|null|
 |**2026-12-23**|**KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition**|Trong Tran et.al.|[link](http://arxiv.org/abs/2612.38650v1)|null|
 |**2026-12-22**|**Padong: Continuous-Time Wave Sequence Architecture for Asynchronous Trajectories and Oscillatory Systems**|Byunggu Yu et.al.|[link](http://arxiv.org/abs/2612.38462v1)|null|
+|**2026-12-28**|**What Matters When Distilling a Chest X-Ray Foundation Model into Compact Students? Transformer-to-Mamba and Transformer-to-CNN Distillation under Teacher-Familiar and Unseen Cohorts**|Muhammad Awais Tariq et.al.|[link](http://arxiv.org/abs/2612.35144v2)|null|
 |**2026-12-21**|**STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations**|Emilio Vital Brazil et.al.|[link](http://arxiv.org/abs/2612.35090v1)|null|
 |**2026-12-21**|**PRIME: Predictive Real-Time Inertial Motion Estimation**|I-Hao Lu et.al.|[link](http://arxiv.org/abs/2612.34875v1)|null|
 |**2026-12-21**|**A code-agnostic streaming AI decoder for real-time quantum error correction**|Samira Sayedsalehi et.al.|[link](http://arxiv.org/abs/2612.33981v1)|null|
@@ -5559,6 +5590,26 @@
 
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
+|**2026-12-29**|**Coloring 3-Colorable Graphs Online**|Ken-ichi Kawarabayashi et.al.|[link](http://arxiv.org/abs/2612.47160v1)|null|
+|**2026-12-29**|**Ultraviolet divergences of a local action canceled by a nonlocal measure**|Alfio Bonanno et.al.|[link](http://arxiv.org/abs/2612.47158v1)|null|
+|**2026-12-29**|**Maximum Rectilinear and Pseudolinear Crossing Numbers: Complexity, Separation, and Coordinate Bounds**|Sammy Bald et.al.|[link](http://arxiv.org/abs/2612.47140v1)|null|
+|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[link](http://arxiv.org/abs/2612.47103v1)|null|
+|**2026-12-29**|**Sublinear Worst-Case Time and Subquadratic Space for Fully-Dynamic Steiner Tree on Graphs with Constant Recourse**|Bibek Maharjan et.al.|[link](http://arxiv.org/abs/2612.47091v1)|null|
+|**2026-12-29**|**Rounding the Bidirected Cut Relaxation for Steiner Forest Below Two**|Morteza Alimi et.al.|[link](http://arxiv.org/abs/2612.47077v1)|null|
+|**2026-12-29**|**A Complete Classification of Boundary and Interior Counts That Force Collinearity in Lattice Triangles**|Jonathan Sakunkoo et.al.|[link](http://arxiv.org/abs/2612.47070v1)|null|
+|**2026-12-29**|**How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures**|Akilan Ramasamy et.al.|[link](http://arxiv.org/abs/2612.47067v1)|null|
+|**2026-12-29**|**An $n^{O(\log\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism**|Rana Dbouk et.al.|[link](http://arxiv.org/abs/2612.47054v1)|null|
+|**2026-12-29**|**Unlocking Precomputation for Temporal Link Prediction**|Xiaoteng Fan et.al.|[link](http://arxiv.org/abs/2612.47049v1)|null|
+|**2026-12-29**|**Optimal radio labelings of trees**|Devsi Bantva et.al.|[link](http://arxiv.org/abs/2612.47044v1)|null|
+|**2026-12-29**|**Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles**|Trishit Mondal et.al.|[link](http://arxiv.org/abs/2612.47032v1)|null|
+|**2026-12-29**|**Finite groups of uniform sublogarithmic diameter**|Engun Bayasgalan et.al.|[link](http://arxiv.org/abs/2612.47020v1)|null|
+|**2026-12-29**|**Global structure of $K_{3,t}$-minor-free graphs**|Chun-Hung Liu et.al.|[link](http://arxiv.org/abs/2612.47019v1)|null|
+|**2026-12-29**|**Cyclic Noncommutative Two-Valued Groups and Non-Backtracking Walks on Graphene and Fullerenes**|V. M. Buchstaber et.al.|[link](http://arxiv.org/abs/2612.47007v1)|null|
+|**2026-12-29**|**One Tree for All Cuts Tight Bounds and Polynomial-Time Constructions**|Mohammad Hajiaghayi et.al.|[link](http://arxiv.org/abs/2612.47002v1)|null|
+|**2026-12-29**|**Pasch-closed triple systems: spectral rigidity and the Hsiang identity**|Daniel J. F. Fox et.al.|[link](http://arxiv.org/abs/2612.47001v1)|null|
+|**2026-12-29**|**Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework**|Feng Li et.al.|[link](http://arxiv.org/abs/2612.46984v1)|null|
+|**2026-12-29**|**LogicalCompose: From a Graph of Ideas to an Article**|Marco Falda et.al.|[link](http://arxiv.org/abs/2612.46978v1)|null|
+|**2026-12-29**|**Quasi-semiregular automorphisms of tetravalent vertex-transitive graphs and an application to self-reverse distance magic labelings**|Ksenija Rozman et.al.|[link](http://arxiv.org/abs/2612.46977v1)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[link](http://arxiv.org/abs/2612.41457v1)|null|
 |**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[link](http://arxiv.org/abs/2612.41440v1)|null|
 |**2026-12-24**|**A counterexample to Tuza's saturation conjecture**|Mei Lu et.al.|[link](http://arxiv.org/abs/2612.41430v1)|null|
@@ -9585,6 +9636,20 @@
 | Date | Title | Authors | Paper | Code |
 |------|--------|---------|--------|--------|
 |**2009-10-31**|**Finite Size Scaling of Domain Chaos**|M. C. Cross et.al.|[link](http://arxiv.org/abs/nlin/0011048v1)|null|
+|**2026-12-29**|**TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps**|Yixuan Wang et.al.|[link](http://arxiv.org/abs/2612.46826v1)|null|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[link](http://arxiv.org/abs/2612.44997v1)|null|
+|**2026-12-28**|**FA-TPGDiff: Fine-Grained and Adaptive Triple-Prior Guided Diffusion for Image Restoration**|Yanjie Tu et.al.|[link](http://arxiv.org/abs/2612.44740v1)|null|
+|**2026-12-28**|**Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation**|Lulu Shi et.al.|[link](http://arxiv.org/abs/2612.44499v1)|null|
+|**2026-12-28**|**NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?**|Minki Hong et.al.|[link](http://arxiv.org/abs/2612.44300v1)|null|
+|**2026-12-27**|**Source-Free Adaptive Gaze Estimation by Uncertainty Reduction**|Xin Cai et.al.|[link](http://arxiv.org/abs/2612.43340v1)|null|
+|**2026-12-26**|**FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions**|Yaman Yeşilnur et.al.|[link](http://arxiv.org/abs/2612.42822v1)|null|
+|**2026-12-26**|**Techno-Economic Digital Twins for 6G Investment Under Cross-Domain Uncertainty**|Ramy Atawia et.al.|[link](http://arxiv.org/abs/2612.42593v1)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[link](http://arxiv.org/abs/2612.42455v1)|null|
+|**2026-12-25**|**Palm-JEPA: Structurally Anchored Joint-Embedding Predictive Architecture for Domain-Robust Palmprint Recognition**|Seyed Jamal Seyedmohammadi et.al.|[link](http://arxiv.org/abs/2612.42200v1)|null|
+|**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[link](http://arxiv.org/abs/2612.41988v1)|null|
+|**2026-12-25**|**Same Math, Different Paths? How Training Data Shapes Reasoning**|Xinshuai Guo et.al.|[link](http://arxiv.org/abs/2612.41943v1)|null|
+|**2026-12-25**|**Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows**|Ting Liu et.al.|[link](http://arxiv.org/abs/2612.41825v1)|null|
+|**2026-12-24**|**Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models**|Eman Ali et.al.|[link](http://arxiv.org/abs/2612.41550v1)|null|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[link](http://arxiv.org/abs/2612.41450v1)|null|
 |**2026-12-24**|**Polarized Prior Guided Diffusion Model for Underwater Image Restoration**|Jiqing Zhang et.al.|[link](http://arxiv.org/abs/2612.40681v1)|null|
 |**2026-12-24**|**Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models**|Liyang Yang et.al.|[link](http://arxiv.org/abs/2612.40557v1)|null|
